@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14d7bbfefe085834a8f73726c51cad48, type: 3}
+  m_Name: IronGloves
+  m_EditorClassIdentifier: 
+  name: Gants en fet
+  description: Des gants en fer
+  visual: {fileID: 21300000, guid: 3f3f612e2e18b4742ba62c1d294abdc6, type: 3}
+  prefab: {fileID: 8928296764084140121, guid: a5c98a24b78fe2e46a34cb6a430b7794, type: 3}
+  armorPoints: 6
+  attackPoints: 0
+  itemType: 1
+  equipmentType: 2
